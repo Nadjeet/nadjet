@@ -15,6 +15,6 @@
     "format:check": "prettier --check \"apps/**/*.{ts,tsx,css,json,html}\" \"packages/api-client/**/*.{ts,json}\" \"**/*.{yml,yaml}\""
   },
   "devDependencies": {
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.1"
   }
 }
